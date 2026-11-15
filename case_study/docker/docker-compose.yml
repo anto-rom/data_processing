@@ -1,0 +1,53 @@
+services:
+  notebook:
+    build:
+      context: ../..
+      dockerfile: case_study/docker/notebook.Dockerfile
+    ports:
+      - "8888:8888"
+    volumes:
+      - ../..:/home/work
+    working_dir: /home/work
+    environment:
+      - PYTHONPATH=/home/work
+    command: >
+      jupyter lab --ip=0.0.0.0 --port=8888 --no-browser
+      --allow-root --NotebookApp.token='' --NotebookApp.password=''
+      --notebook-dir=/home/work
+
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: nexo
+      POSTGRES_PASSWORD: nexo
+      POSTGRES_DB: nexo
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nexo"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  dbt:
+    build:
+      context: ../..
+      dockerfile: case_study/docker/dbt.Dockerfile
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ../..:/home/work
+    working_dir: /home/work/case_study/dbt_project
+    environment:
+      - DBT_PROFILES_DIR=/home/work/case_study/dbt_project
+      - POSTGRES_HOST=postgres
+      - POSTGRES_USER=nexo
+      - POSTGRES_PASSWORD=nexo
+      - POSTGRES_DB=nexo
+
+volumes:
+  pgdata:

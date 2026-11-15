@@ -1,0 +1,125 @@
+customer_id,first_name,last_name,email,city,country,signup_date,segment
+1,Manuel,López,manuel.lópez1@email.com,Alicante,ES,2023-03-13,standard
+2,Víctor,Molina,,Valencia,ES,2023-04-30,premium
+3,Raquel,Blanco,raquel.blanco3@email.com,Córdoba,ES,2024-01-24,standard
+4,Miguel,Vázquez  ,miguel.vázquez4@email.com,Hospitalet,ES,2023-07-03,premium
+5,Gonzalo,Pérez,gonzalo.pérez5@email.com,Hospitalet,ES,10/10/2023,standard
+6,Teresa,Hernández,teresa.hernández6@email.com,Barcelona,ES,31/01/2024,premium
+7,Cristina,Romero,cristina.romero7@email.com,Gijón,ES,2023-07-09,standard
+8,Carmen,Jiménez,carmen.jiménez8@email.com,Alicante,ES,2023-08-25,standard
+9,Laura,González,laura.gonzález9@email.com,Barcelona,ES,25/07/2023,standard
+10,Laura,Díaz,laura.díaz10@email.com,Hospitalet,ESP,15/03/2023,standard
+11,Víctor,Molina  ,víctor.molina11@email.com,Hospitalet,ES,2023-04-23,standard
+12,Antonio,Pérez,antonio.pérez12@email.com,Málaga,ESP,02/11/2023,standard
+13,Elena,García,elena.garcía13@email.com,Sevilla,España,20/01/2024,standard
+14,Pilar,Suárez,,Córdoba,España,26/01/2024,premium
+15,Silvia,Hernández,silvia.hernández15@email.com,Málaga,España,2024-05-03,premium
+16,Hélor,López  ,hélor.lópez16@email.com,Gijón,ES,03/05/2023,premium
+17,Hélor,Rodríguez,hélor.rodríguez17@email.com,Badajoz,ES,2023-03-07,premium
+18,Alicia,Molina,alicia.molina18@email.com,Badajoz,ES,2024-01-01,standard
+19,Adrián,Morales,adrián.morales19@email.com,Alicante,ES,23/06/2023,premium
+20,Carmen,González,carmen.gonzález20@email.com,Barcelona,ES,2023-02-06,vip
+21,Dolores,Ortega,dolores.ortega21@email.com,Granada,ESP,08/04/2023,standard
+22,Gonzalo,González,gonzalo.gonzález22@email.com,Sevilla,ES,2023-07-26,premium
+23,Patricia,Gómez,patricia.gómez23@email.com,Córdoba,ESP,2023-05-08,premium
+24,Enrique,Sánchez,,Badajoz,ES,11/05/2024,standard
+25,Miguel,Serrano,miguel.serrano25@email.com,Málaga,ESP,2023-01-02,vip
+26,Marta,Molina,marta.molina26@email.com,Badajoz,ESP,21/03/2023,standard
+27,Raquel,González,raquel.gonzález27@email.com,Barcelona,ES,2023-10-27,premium
+28,Francisco,Ruiz,,Valencia,ES,26/07/2023,premium
+29,Ignacio,Fernández,ignacio.fernández29@email.com,Oviedo,ES,23/04/2024,standard
+30,  Rubén,Gómez,rubén.gómez30@email.com,Valladolid,ESP,2023-06-11,premium
+31,Teresa,Sánchez,,Bilbao,España,16/05/2023,vip
+32,Álvaro,Navarro,álvaro.navarro32@email.com,Badajoz,ES,2023-11-10,standard
+33,Enrique,Torres,enrique.torres33@email.com,Sevilla,ES,16/05/2023,premium
+34,  Marta,Díaz,marta.díaz34@email.com,Bilbao,ES,2023-09-16,premium
+35,Sergio,Martínez,,Zaragoza,ES,2023-03-24,premium
+36,Manuel,Rodríguez,manuel.rodríguez36@email.com,Zaragoza,España,2023-01-19,premium
+37,María,Torres,maría.torres37@email.com,Barcelona,ES,2023-04-18,standard
+38,Nuria,Martín  ,nuria.martín38@email.com,Alicante,ES,2024-05-14,standard
+39,Diego,Blanco  ,diego.blanco39@email.com,Alicante,ES,2023-03-23,premium
+40,Beatriz,Moreno,beatriz.moreno40@email.com,Vitoria,ES,2023-06-06,standard
+41,Rubén,Vázquez,rubén.vázquez41@email.com,Valencia,ES,2023-06-29,standard
+42,  Diego,López,diego.lópez42@email.com,Córdoba,ES,2023-10-25,vip
+43,Sofía,Domínguez,sofía.domínguez43@email.com,Oviedo,ES,2023-07-17,standard
+44,Ana,Castro,ana.castro44@email.com,Badajoz,ES,2023-07-06,standard
+45,Manuel,Torres,manuel.torres45@email.com,A Coruña,ES,2023-07-26,premium
+46,Cristina,Ruiz,cristina.ruiz46@email.com,Valladolid,ESP,2023-10-08,vip
+47,Víctor,Domínguez  ,víctor.domínguez47@email.com,Vitoria,ES,2023-09-19,standard
+48,  Silvia,Vázquez,silvia.vázquez48@email.com,Alicante,ES,2023-04-26,standard
+49,Beatriz,Rodríguez  ,beatriz.rodríguez49@email.com,Bilbao,ESP,2023-09-11,standard
+50,Isabel,Molina,isabel.molina50@email.com,Oviedo,ESP,2023-01-26,premium
+51,Adrián,Domínguez,adrián.domínguez51@email.com,Vitoria,España,2024-02-22,premium
+52,Patricia,Jiménez,patricia.jiménez52@email.com,Granada,ESP,2023-05-13,standard
+53,Hélor,Muñoz  ,hélor.muñoz53@email.com,Valencia,ES,01/05/2023,vip
+54,Pedro,Moreno,pedro.moreno54@email.com,Zaragoza,ES,2023-02-02,vip
+55,Miguel,Blanco,miguel.blanco55@email.com,Madrid,España,2023-07-14,vip
+56,Nuria,Moreno,nuria.moreno56@email.com,Córdoba,ESP,06/09/2023,vip
+57,Pilar,Suárez  ,pilar.suárez57@email.com,Badajoz,ES,2024-04-09,premium
+58,Iván,Gómez,iván.gómez58@email.com,Málaga,ES,2023-05-14,standard
+59,Cristina,Romero  ,cristina.romero59@email.com,A Coruña,ES,03/03/2024,premium
+60,Sofía,Moreno,sofía.moreno60@email.com,Barcelona,ES,01/05/2024,premium
+61,Beatriz,Pérez,beatriz.pérez61@email.com,Bilbao,ESP,25/12/2023,vip
+62,Manuel,Jiménez,manuel.jiménez62@email.com,Sevilla,España,2023-01-14,premium
+63,Rubén,Hernández,,Alicante,ES,2023-12-23,standard
+64,  Teresa,Martínez,teresa.martínez64@email.com,A Coruña,ES,2023-02-05,vip
+65,Hélor,Sánchez,hélor.sánchez65@email.com,Gijón,ESP,29/12/2023,standard
+66,Sergio,Ortega,sergio.ortega66@email.com,Córdoba,ES,12/03/2024,premium
+67,Gonzalo,Ramírez,gonzalo.ramírez67@email.com,Granada,ES,2023-04-04,vip
+68,Alicia,Romero,alicia.romero68@email.com,Oviedo,ES,13/02/2023,standard
+69,Beatriz,Delgado,beatriz.delgado69@email.com,Madrid,ES,31/05/2023,standard
+70,Álvaro,Ortega,álvaro.ortega70@email.com,Gijón,ESP,2024-01-17,vip
+71,Elena,Moreno,elena.moreno71@email.com,Bilbao,ES,2023-03-03,standard
+72,Beatriz,Romero,beatriz.romero72@email.com,Oviedo,España,2023-05-25,standard
+73,Pablo,García,pablo.garcía73@email.com,Zaragoza,ES,2023-01-24,premium
+74,Hélor,Sánchez,hélor.sánchez74@email.com,Valladolid,ESP,2023-09-03,standard
+75,  Beatriz,Pérez,beatriz.pérez75@email.com,Hospitalet,ESP,2023-02-07,standard
+76,Teresa,Torres,teresa.torres76@email.com,Alicante,ES,2023-10-13,premium
+77,Adrián,Ramírez,adrián.ramírez77@email.com,Vitoria,ES,2024-03-16,standard
+78,Ignacio,Sánchez,ignacio.sánchez78@email.com,Bilbao,ES,2023-05-16,standard
+79,Pilar,García,pilar.garcía79@email.com,Granada,ES,17/01/2023,standard
+80,Carmen,Moreno,carmen.moreno80@email.com,Bilbao,ESP,2023-02-28,standard
+81,Pedro,Rodríguez,,Valladolid,España,2024-01-19,vip
+82,  Pablo,Serrano,pablo.serrano82@email.com,Oviedo,España,2023-09-10,premium
+83,Laura,Álvarez,,Alicante,España,2023-10-28,standard
+84,Ángel,Ortega,ángel.ortega84@email.com,Vitoria,ES,2023-04-03,standard
+85,Francisco,Ortega,francisco.ortega85@email.com,Vigo,ES,10/12/2023,standard
+86,Marta,Serrano,marta.serrano86@email.com,Badajoz,ES,21/08/2023,vip
+87,Rubén,Cortés,rubén.cortés87@email.com,Madrid,España,2023-08-25,standard
+88,Hélor,Morales,hélor.morales88@email.com,Bilbao,ES,09/10/2023,vip
+89,Manuel,López,manuel.lópez89@email.com,Alicante,ES,2023-06-09,premium
+90,Manuel,Suárez,manuel.suárez90@email.com,Zaragoza,ESP,2024-04-22,premium
+91,Beatriz,Ortega,beatriz.ortega91@email.com,Badajoz,ES,16/07/2023,premium
+92,Carmen,Romero,carmen.romero92@email.com,A Coruña,ES,2024-04-23,vip
+93,Pablo,Delgado,pablo.delgado93@email.com,Vitoria,España,2023-09-05,premium
+94,  Laura,Hernández,laura.hernández94@email.com,Alicante,España,16/07/2023,standard
+95,Cristina,Ramírez,cristina.ramírez95@email.com,Zaragoza,ESP,08/05/2024,premium
+96,Isabel,Morales  ,isabel.morales96@email.com,Vitoria,ES,05/01/2024,standard
+97,Elena,Vázquez,elena.vázquez97@email.com,Hospitalet,ES,2024-03-12,standard
+98,Laura,Delgado,laura.delgado98@email.com,Barcelona,España,05/02/2023,standard
+99,  Francisco,Molina,francisco.molina99@email.com,Sevilla,ESP,2023-03-27,premium
+100,Marta,Ramos,marta.ramos100@email.com,Zaragoza,ES,2023-09-29,standard
+101,Francisco,Ramírez,francisco.ramírez101@email.com,Alicante,ESP,2024-04-12,standard
+102,Elena,García,elena.garcía102@email.com,Vitoria,ES,2023-12-13,premium
+103,Víctor,Torres,víctor.torres103@email.com,A Coruña,ES,2023-08-22,standard
+104,  Isabel,Muñoz,isabel.muñoz104@email.com,Gijón,España,2023-06-01,vip
+105,Rubén,Romero,,Barcelona,España,2024-01-17,vip
+106,Sofía,Moreno,sofía.moreno106@email.com,Córdoba,ES,18/11/2023,standard
+107,Patricia,Martínez,patricia.martínez107@email.com,Zaragoza,ES,10/04/2024,standard
+108,Raquel,Gil,raquel.gil108@email.com,Córdoba,ES,2023-05-12,standard
+109,Diego,Pérez,diego.pérez109@email.com,Valencia,ES,2024-01-22,standard
+110,Enrique,Gil,enrique.gil110@email.com,Hospitalet,ES,2023-05-16,standard
+111,Elena,Ramírez,elena.ramírez111@email.com,Gijón,ES,12/12/2023,premium
+112,  Laura,Moreno  ,laura.moreno112@email.com,Vitoria,ES,2023-11-29,standard
+113,Hélor,Pérez,hélor.pérez113@email.com,Badajoz,ES,2023-07-18,standard
+114,Raquel,Blanco,raquel.blanco114@email.com,Zaragoza,ESP,02/12/2023,standard
+115,  Sergio,Martínez,sergio.martínez115@email.com,Bilbao,ESP,2023-08-16,vip
+116,  Raquel,Ramos,,Córdoba,ES,10/05/2024,standard
+117,  Alicia,López,,Vigo,ES,2023-03-06,standard
+118,  Miguel,Díaz,miguel.díaz118@email.com,Alicante,ES,01/02/2024,premium
+119,  Pedro,Gómez,pedro.gómez119@email.com,Málaga,ES,2023-12-05,standard
+120,Javier,Domínguez  ,,Córdoba,ES,2023-03-06,premium
+6,Teresa,Hernández,teresa.hernández6@email.com,Barcelona,ES,31/01/2024,premium
+18,Alicia,Molina,alicia.molina18@email.com,Badajoz,ES,2024-01-01,standard
+43,Sofía,Domínguez,sofía.domínguez43@email.com,Oviedo,ES,2023-07-17,standard
+11,Ana María,Molina  ,ana.maria.conflict@email.com,Hospitalet,ES,2023-04-23,standard

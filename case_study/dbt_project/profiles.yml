@@ -1,0 +1,12 @@
+nexo_commerce:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('POSTGRES_HOST', 'localhost') }}"
+      user: "{{ env_var('POSTGRES_USER', 'nexo') }}"
+      password: "{{ env_var('POSTGRES_PASSWORD', 'nexo') }}"
+      port: 5432
+      dbname: "{{ env_var('POSTGRES_DB', 'nexo') }}"
+      schema: public
+      threads: 4

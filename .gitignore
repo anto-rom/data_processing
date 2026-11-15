@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node / Slidev
+node_modules/
+*.log
+
+# Docker
+*.pid
+
+# dbt
+target/
+dbt_packages/
+logs/
+user.yml
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/settings.json
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Outputs generados
+pdfs/*.pdf
+!**/pdfs/.gitkeep
+exported_pdfs/
+*.pdf
+
+# Datos generados (se regeneran con scripts)
+case_study/data/processed/
+case_study/data/staging/
+
+# Entregas de alumnos (no versionar)
+entregables/
+.user.yml
+
+# Espacio de trabajo del agente
+.sisyphus/

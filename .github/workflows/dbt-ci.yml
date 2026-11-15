@@ -1,0 +1,56 @@
+name: dbt CI
+
+on:
+  pull_request:
+    branches: [main, 'alumno/**']
+  push:
+    branches: [main, 'alumno/**']
+
+jobs:
+  dbt-build:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: nexo
+          POSTGRES_PASSWORD: nexo
+          POSTGRES_DB: nexo
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dbt
+        run: pip install dbt-postgres~=1.8.0
+
+      - name: dbt debug
+        env:
+          POSTGRES_HOST: localhost
+          POSTGRES_USER: nexo
+          POSTGRES_PASSWORD: nexo
+          POSTGRES_DB: nexo
+          DBT_PROFILES_DIR: case_study/dbt_project
+        run: dbt debug --project-dir case_study/dbt_project
+
+      - name: dbt build
+        env:
+          POSTGRES_HOST: localhost
+          POSTGRES_USER: nexo
+          POSTGRES_PASSWORD: nexo
+          POSTGRES_DB: nexo
+          DBT_PROFILES_DIR: case_study/dbt_project
+        run: dbt build --project-dir case_study/dbt_project
+
+      - name: Tests del proyecto final
+        run: pip install pytest && pytest blocks/b05-productivizacion/exercise/tests/ -v

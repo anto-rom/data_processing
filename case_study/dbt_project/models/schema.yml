@@ -1,0 +1,100 @@
+version: 2
+
+models:
+  - name: stg_customers
+    description: "Clientes limpios: encoding corregido, deduplicados, fechas normalizadas."
+    columns:
+      - name: customer_id
+        description: "PK de cliente."
+        tests:
+          - unique
+          - not_null
+      - name: email
+        description: "Puede ser nulo."
+        tests:
+          - not_null:
+              config:
+                severity: warn
+      - name: country_code
+        description: "Código ISO normalizado."
+        tests:
+          - accepted_values:
+              values: ['ES', 'FR', 'IT', 'DE', 'PT']
+      - name: segment
+        tests:
+          - accepted_values:
+              values: ['premium', 'standard', 'vip']
+
+  - name: stg_orders
+    description: "Pedidos sin cancelados, con moneda por defecto EUR."
+    columns:
+      - name: order_id
+        tests:
+          - unique
+          - not_null
+      - name: customer_id
+        tests:
+          - not_null
+      - name: status
+        tests:
+          - accepted_values:
+              values: ['delivered', 'shipped', 'pending']
+      - name: total_amount
+        tests:
+          - not_null
+
+  - name: stg_transactions
+    description: "Pagos deduplicados por txn_id, con clasificación de tipo."
+    columns:
+      - name: txn_id
+        tests:
+          - unique
+          - not_null
+      - name: amount
+        description: "Negativo si es reembolso."
+      - name: status
+        tests:
+          - accepted_values:
+              values: ['completed', 'pending', 'failed', 'refunded']
+
+  - name: stg_order_items
+    description: "Líneas de producto desanidadas del JSON."
+    columns:
+      - name: order_id
+        tests:
+          - not_null
+      - name: product_id
+        tests:
+          - not_null
+
+  - name: int_orders_enriched
+    description: "Pedidos con importes agregados de pagos y líneas de producto."
+    columns:
+      - name: order_id
+        tests:
+          - unique
+          - not_null
+
+  - name: dim_customers
+    description: "Dimensión de cliente con métricas de comportamiento."
+    columns:
+      - name: customer_id
+        tests:
+          - unique
+          - not_null
+      - name: value_tier
+        tests:
+          - accepted_values:
+              values: ['high', 'medium', 'low', 'inactive']
+
+  - name: fct_orders
+    description: "Hecho de pedidos. Modelo incremental."
+    columns:
+      - name: order_id
+        tests:
+          - unique
+          - not_null
+      - name: payment_status
+        tests:
+          - accepted_values:
+              values: ['fully_paid', 'partially_paid', 'unpaid']

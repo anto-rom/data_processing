@@ -1,0 +1,86 @@
+version: 2
+
+sources:
+  - name: raw
+    description: "Ficheros crudos de Nexo Commerce cargados a la capa raw."
+    schema: raw
+    tables:
+      - name: customers
+        description: "Clientes exportados del CRM heredado. Encoding Latin-1, con duplicados."
+        columns:
+          - name: customer_id
+            description: "Identificador de cliente."
+          - name: first_name
+            description: "Nombre."
+          - name: last_name
+            description: "Apellidos."
+          - name: email
+            description: "Email. Puede ser vacío."
+          - name: city
+            description: "Ciudad."
+          - name: country
+            description: "País sin normalizar (ES, ESP, España)."
+          - name: signup_date
+            description: "Fecha de alta en dos formatos."
+          - name: segment
+            description: "Segmento comercial."
+
+      - name: orders
+        description: "Pedidos de la Orders API. JSON anidado aplanado a tabla."
+        columns:
+          - name: order_id
+            description: "Identificador de pedido."
+          - name: customer_id
+            description: "FK a customers."
+          - name: customer_name
+            description: "Nombre del cliente embebido en el pedido."
+          - name: customer_email
+            description: "Email del cliente embebido."
+          - name: order_date
+            description: "Fecha del pedido."
+          - name: status
+            description: "Estado: delivered, shipped, pending, cancelled."
+          - name: currency
+            description: "Moneda. Puede ser nulo (asumir EUR)."
+          - name: shipping_address
+            description: "Dirección de envío. Puede ser nulo."
+          - name: shipping_city
+            description: "Ciudad de envío."
+          - name: shipping_zip
+            description: "Código postal."
+          - name: n_items
+            description: "Número de líneas de producto."
+          - name: total_amount
+            description: "Importe total del pedido."
+
+      - name: order_items
+        description: "Líneas de producto de cada pedido (desanidado del JSON)."
+        columns:
+          - name: order_id
+            description: "FK a orders."
+          - name: product_id
+            description: "Identificador de producto."
+          - name: product_name
+            description: "Nombre del producto."
+          - name: qty
+            description: "Cantidad."
+          - name: unit_price
+            description: "Precio unitario."
+
+      - name: transactions
+        description: "Pagos de PayDB. Incluye reembolsos negativos."
+        columns:
+          - name: txn_id
+            description: "Identificador de transacción."
+          - name: order_id
+            description: "FK a orders. Puede ser vacío."
+          - name: amount
+            description: "Importe. Negativo si es reembolso."
+          - name: currency
+            description: "Moneda (EUR o GBP)."
+          - name: payment_method
+            description: "Método de pago."
+          - name: txn_timestamp
+            description: "Fecha y hora de la transacción."
+          - name: status
+            description: "completed, pending, failed, refunded."
