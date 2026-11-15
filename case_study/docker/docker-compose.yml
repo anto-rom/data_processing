@@ -42,6 +42,9 @@ services:
     volumes:
       - ../..:/home/work
     working_dir: /home/work/case_study/dbt_project
+    # El contenedor se mantiene en vivo para poder usar `docker compose exec dbt ...`
+    # (es como se ejecutan los tests públicos y dbt build, ver exercise/README.md).
+    command: sleep infinity
     environment:
       - DBT_PROFILES_DIR=/home/work/case_study/dbt_project
       - POSTGRES_HOST=postgres
