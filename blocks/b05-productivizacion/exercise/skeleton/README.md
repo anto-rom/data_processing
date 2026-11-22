@@ -6,9 +6,9 @@ Este directorio es tu punto de partida. Rellénalo **en tu rama** (`alumno/<tu-n
 
 ```
 skeleton/
-├── README.md              # Tus criterios de diseño y cómo lo corres (lo rellenas tú)
+├── README.md              # Tus criterios de diseño y cómo lo ejecutas (lo rellenas tú)
 ├── ingestion/
-│   ├── ingest.py          # Lectura de los 3 ficheros crudos
+│   ├── ingest.py          # Lectura de los 3 ficheros raw
 │   ├── validate.py        # Validación con Pandera
 │   └── requirements.txt
 └── dbt_project/
@@ -31,11 +31,11 @@ Los tests públicos **no** están aquí: viven en `../tests/` y son tu Quality G
 2. Rellena `ingestion/` con la lectura y limpieza en Python.
 3. Monta el proyecto dbt en `dbt_project/`.
 4. Completa este `README.md`: qué criterios de diseño has seguido, por qué, y cómo se pone en marcha el pipeline entero desde una máquina limpia.
-5. Corre la batería de tests: `pytest blocks/b05-productivizacion/exercise/tests/ -v` (desde el contenedor dbt).
+5. Ejecuta la batería de tests: `pytest blocks/b05-productivizacion/exercise/tests/ -v` (desde el contenedor dbt).
 
 ## Recursos
 
-- Datos crudos: `case_study/data/raw/`
+- Datos raw: `case_study/data/raw/`
 - Proyecto dbt de referencia: `case_study/dbt_project/`
 - Enunciado completo: `exercise/README.md`
 - Checklist de calidad: `shared/templates/quality-checklist.md`

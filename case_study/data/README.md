@@ -1,6 +1,6 @@
 # Datos de Nexo Commerce
 
-## Ficheros crudos
+## Ficheros raw
 
 ### `raw/customers.csv`
 
@@ -23,7 +23,7 @@ Exportación del CRM heredado (CRM-Legacy). Encoding **Latin-1** (no UTF-8).
 
 1. Encoding Latin-1 con acentos (José, García, Muñoz, Rodríguez).
 2. 3 filas duplicadas exactas.
-3. 5 emails vacíos.
+3. 13 emails vacíos.
 4. Fechas en dos formatos distintos.
 5. País escrito de tres formas distintas.
 6. Espacios extra en nombres.
@@ -86,8 +86,8 @@ Volcado de la tabla `payments` de PayDB (base de datos transaccional).
 **Problemas intencionados:**
 
 1. Reembolsos con `amount` negativo y `status = refunded`.
-2. 4 pagos con `order_id` vacío.
-3. Moneda GBP en 3 transacciones (venta internacional).
+2. 7 pagos con `order_id` vacío.
+3. Moneda GBP en 2 transacciones (venta internacional).
 4. Un `txn_id` duplicado.
 5. Estados `failed` que no deben contar como ingreso.
 

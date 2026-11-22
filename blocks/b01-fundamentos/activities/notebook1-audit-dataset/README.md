@@ -2,7 +2,13 @@
 
 ## Objetivo pedagógico
 
-Que el alumno sepa auditar un dataset crudo antes de transformarlo: inventariar ficheros, detectar el encoding, inspeccionar estructuras anidadas y contar los problemas de calidad con números. El entregable es un inventario en Markdown con la acción propuesta por fichero.
+Que el alumno sepa auditar un dataset raw antes de transformarlo: 
+- Inventariar ficheros.
+- Detectar encoding.
+- Inspeccionar estructuras anidadas.
+- Contabilizar problemas de calidad numéricamente.
+
+El entregable es un inventario en Markdown con la acción propuesta por fichero.
 
 ## Requisitos
 

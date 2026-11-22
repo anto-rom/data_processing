@@ -8,7 +8,7 @@
 
 | Bloque | Sesión | Qué haces |
 |---|---|---|
-| 1. Fundamentos | 1 | Auditas datos crudos, diseñas el pipeline, comparas formatos |
+| 1. Fundamentos | 1 | Auditas datos raw, diseñas el pipeline, comparas formatos |
 | 2. Python | 1 | Construyes la capa staging con pandas/Polars |
 | 3. SQL y dbt | 2 | Montas el proyecto dbt por capas con modelo incremental |
 | 4. Calidad | 3 | Testeas, validas y documentas el pipeline |
@@ -84,7 +84,7 @@ El proyecto pide un pipeline completo sobre Nexo Commerce:
 | Recurso | Dónde |
 |---|---|
 | Instalación y verificación del entorno | `INSTALACION.md` |
-| Datos crudos | `case_study/data/raw/` |
+| Datos raw | `case_study/data/raw/` |
 | Descripción de datos | `case_study/data/README.md` |
 | Proyecto dbt de referencia | `case_study/dbt_project/` |
 | Notebooks de clase | `blocks/bNN-*/activities/` |

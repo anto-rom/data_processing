@@ -2,7 +2,7 @@
 
 ## Objetivo
 
-Que el alumno escriba descripciones en `schema.yml`, genere la documentación con `dbt docs generate` y rastree `lifetime_value` desde el mart hasta su origen crudo.
+Que el alumno escriba descripciones en `schema.yml`, genere la documentación con `dbt docs generate` y rastree `lifetime_value` desde el mart hasta su origen raw.
 
 ## Requisitos
 

@@ -4,7 +4,7 @@
 
 ## Por qué este caso
 
-El enunciado del módulo pide convertir ficheros crudos heterogéneos en un modelo analítico por capas. Nexo encaja porque:
+El enunciado del módulo pide convertir ficheros raw heterogéneos en un modelo analítico por capas. Nexo encaja porque:
 
 - Un **CSV con encoding inconsistente** (exportado desde un sistema heredado).
 - Un **JSON anidado** (API de pedidos con estructura jerárquica).
@@ -41,7 +41,7 @@ case_study/
 ├── README.md              # Este archivo
 ├── data/
 │   ├── README.md          # Descripción detallada de los datos y problemas
-│   ├── raw/               # Ficheros crudos tal cual llegan
+│   ├── raw/               # Ficheros raw tal cual llegan
 │   │   ├── customers.csv
 │   │   ├── orders.json
 │   │   └── transactions.csv

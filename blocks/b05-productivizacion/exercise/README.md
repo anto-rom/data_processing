@@ -6,11 +6,11 @@
 
 ## Objetivo
 
-Convertir los ficheros crudos de Nexo Commerce en un modelo analítico listo para consumo, con un pipeline por capas, testeado, documentado y reproducible.
+Convertir los ficheros raw de Nexo Commerce en un modelo analítico listo para consumo, con un pipeline por capas, testeado, documentado y reproducible.
 
 ## Contexto
 
-Nexo Commerce te ha pasado tres ficheros crudos:
+Nexo Commerce te ha pasado tres ficheros raw:
 
 - `customers.csv` (encoding Latin-1, duplicados, fechas mixtas).
 - `orders.json` (JSON anidado).
@@ -55,7 +55,7 @@ docker compose exec dbt pytest /home/work/blocks/b05-productivizacion/exercise/t
 
 ## Qué tienes que conseguir
 
-- [ ] Script Python de ingesta que lee los 3 ficheros crudos y los deja en una capa intermedia.
+- [ ] Script Python de ingesta que lee los 3 ficheros raw y los deja en una capa intermedia.
 - [ ] Validación Pandera del esquema de customers y transactions.
 - [ ] Proyecto dbt con `staging/`, `intermediate/` y `marts/`.
 - [ ] Al menos 3 modelos staging, 1 intermediate y 2 marts.

@@ -51,7 +51,7 @@ Relacionado con `shared/templates/data_contract.md` (contrato de datos).
 ## 7. Reproducción
 
 - [ ] Un compañero clona el repo y levanta el entorno solo con el README.
-- [ ] El pipeline completo corre desde cero: ingesta → dbt → tests → docs.
+- [ ] El pipeline completo se ejecuta desde cero: ingesta → dbt → tests → docs.
 - [ ] No hay pasos manuales no documentados.
 - [ ] Los tiempos de ejecución son razonables y se han medido al menos una vez.
 

@@ -18,7 +18,7 @@ Módulo del Máster en Data Engineering. Este es el repositorio del curso: aquí
 |---|---|
 | `blocks/bNN-*/activities/` | Los notebooks de clase, uno por práctica |
 | `blocks/b05-productivizacion/exercise/` | Enunciado, skeleton y tests públicos del proyecto final |
-| `case_study/` | Datos crudos de Nexo Commerce, entorno Docker y proyecto dbt de referencia |
+| `case_study/` | Datos raw de Nexo Commerce, entorno Docker y proyecto dbt de referencia |
 | `evaluacion/` | Guía del alumno y rúbrica pública |
 | `shared/` | Plantillas (contrato de datos, checklist de calidad) |
 

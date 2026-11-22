@@ -21,7 +21,7 @@ Máximo 35 puntos. Cada criterio tiene 0, 0.5, 1 o 2 puntos según se indique.
 
 | ID | Criterio | Pts | 0 | 0.5 | 1 |
 |---|---|---|---|---|---|
-| C1 | Lee los 3 ficheros crudos con el encoding/formato correcto | 2 | No lee alguno | Lee pero sin tratar encoding | Lee los 3 correctamente |
+| C1 | Lee los 3 ficheros raw con el encoding/formato correcto | 2 | No lee alguno | Lee pero sin tratar encoding | Lee los 3 correctamente |
 | C2 | Limpieza inicial aplicada (dedup, nulos, fechas, texto) | 2 | No limpia | Limpieza parcial | Limpieza completa y documentada |
 | C3 | Validación de esquema con Pandera | 2 | No valida | Schema presente pero no se ejecuta | Schema que valida y rechaza datos malos |
 

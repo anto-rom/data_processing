@@ -8,7 +8,7 @@ Que el alumno declare las tres fuentes de Nexo en `sources.yml`, escriba los tre
 
 - Entorno del curso levantado y Jupyter Lab en http://localhost:8888.
 - `notebook1-bootstrap-dbt-project` completado (el notebook recrea la configuración si falta algo).
-- Datos crudos en `case_study/data/raw/`.
+- Datos raw en `case_study/data/raw/`.
 
 ## Archivos
 
