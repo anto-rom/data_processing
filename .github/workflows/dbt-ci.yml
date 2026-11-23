@@ -51,6 +51,3 @@ jobs:
           POSTGRES_DB: nexo
           DBT_PROFILES_DIR: case_study/dbt_project
         run: dbt build --project-dir case_study/dbt_project
-
-      - name: Tests del proyecto final
-        run: pip install pytest && pytest blocks/b05-productivizacion/exercise/tests/ -v

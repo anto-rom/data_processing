@@ -17,7 +17,7 @@ Que el alumno revise código de transformación con una checklist pública, anot
 
 ## Qué debe ver el alumno
 
-- La checklist pública de siete criterios, la misma de la rúbrica final.
+- La checklist pública de siete criterios, la misma que se usa en la revisión de código.
 - Una función de Python con problemas que se ejecuta sin errores.
 - Un fragmento de SQL de Nexo con problemas equivalentes.
 - Una lista de hallazgos con `que`, `por_que` y `sugerencia`.

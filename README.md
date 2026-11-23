@@ -1,9 +1,8 @@
 # Procesamiento y transformación de datos
 
-Módulo del Máster en Data Engineering. Este es el repositorio del curso: aquí trabajas los notebooks de clase y entregas el proyecto final en tu rama.
+Módulo del Máster en Data Engineering. Este es el repositorio del curso: aquí trabajas los notebooks de clase y los entregas en tu rama.
 
 **Sesiones (jueves):** 3, 10 y 17 de diciembre de 2026.
-**Entrega del proyecto:** 31 de diciembre de 2026.
 **Caso de estudio:** Nexo Commerce (marketplace ficticio de electrónica y hogar).
 
 ## Empieza por aquí
@@ -17,9 +16,8 @@ Módulo del Máster en Data Engineering. Este es el repositorio del curso: aquí
 | Carpeta | Contenido |
 |---|---|
 | `blocks/bNN-*/activities/` | Los notebooks de clase, uno por práctica |
-| `blocks/b05-productivizacion/exercise/` | Enunciado, skeleton y tests públicos del proyecto final |
 | `case_study/` | Datos raw de Nexo Commerce, entorno Docker y proyecto dbt de referencia |
-| `evaluacion/` | Guía del alumno y rúbrica pública |
+| `evaluacion/` | Guía del alumno |
 | `shared/` | Plantillas (contrato de datos, checklist de calidad) |
 
 ## Calendario
@@ -28,33 +26,25 @@ Módulo del Máster en Data Engineering. Este es el repositorio del curso: aquí
 |---|---|---|
 | Jueves 3 de diciembre de 2026 | 1 | Fundamentos + Transformación con Python |
 | Jueves 10 de diciembre de 2026 | 2 | Transformación con SQL y dbt |
-| Jueves 17 de diciembre de 2026 | 3 | Calidad y productivización + briefing del proyecto |
-| 31 de diciembre de 2026 | Entrega | Proyecto final |
+| Jueves 17 de diciembre de 2026 | 3 | Calidad y productivización y cierre del módulo |
 
 En clase trabajas los notebooks guiados, con un bloque corto de teoría antes de cada uno.
 
 ## Evaluación
 
-- **30%**: 5 tests de bloque de opción múltiple (CertiDevs).
-- **70%**: proyecto práctico individual (`blocks/b05-productivizacion/exercise/`).
+- **30%**: examen tipo test de opción múltiple (aula virtual).
+- **70%**: los retos finales de los notebooks, entregados en tu rama.
 
-Sin requisitos ocultos: todo lo evaluado está en el enunciado y en `evaluacion/rubrica.md`.
+Sin requisitos ocultos: el reto de cada notebook está en el propio notebook.
 
-## Entrega del proyecto
+## Entrega de los notebooks
 
 ```bash
 git checkout -b alumno/<tu-nombre>
-# ... trabajo en tu rama ...
+# ... trabajo en tus notebooks ...
 git add .
-git commit -m "E5: pipeline completo de Nexo Commerce"
+git commit -m "Retos de los notebooks"
 git push origin alumno/<tu-nombre>
-```
-
-Los tests públicos son tu Quality Gate:
-
-```bash
-docker compose -f case_study/docker/docker-compose.yml exec dbt \
-  pytest /home/work/blocks/b05-productivizacion/exercise/tests/ -v
 ```
 
 ## Contacto

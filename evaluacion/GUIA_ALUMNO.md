@@ -20,8 +20,7 @@
 |---|---|
 | Jueves 3 de diciembre de 2026 | Sesión 1: bloques 1 y 2 (auditoría, formatos, staging en Python) |
 | Jueves 10 de diciembre de 2026 | Sesión 2: bloque 3 (proyecto dbt completo) |
-| Jueves 17 de diciembre de 2026 | Sesión 3: bloques 4 y 5 (calidad, productivización) y briefing del proyecto |
-| 31 de diciembre de 2026 | Fecha límite de entrega del proyecto |
+| Jueves 17 de diciembre de 2026 | Sesión 3: bloques 4 y 5 (calidad, productivización) y cierre del módulo |
 
 Las sesiones son prácticas: trabajas los notebooks en clase, guiados por el profesor, con un bloque corto de teoría justo antes de cada uno.
 
@@ -47,37 +46,26 @@ docker compose -f case_study/docker/docker-compose.yml up --build
 
 | Componente | Peso | Cómo |
 |---|---|---|
-| Tests de bloque (5) | 30% | CertiDevs. 10 preguntas de opción múltiple por test. |
-| Proyecto práctico | 70% | Repositorio Git individual. Rúbrica pública. |
+| Examen tipo test | 30% | Opción múltiple en el aula virtual |
+| Notebooks de clase | 70% | Entregados en tu rama del repositorio |
 
-**Fórmula:** `nota = 0.30 × media_tests + 0.70 × nota_proyecto`
+**Fórmula:** `nota = 0.30 × nota_examen + 0.70 × nota_notebooks`
 
 Nota mínima para aprobar: 5.
 
-## Tests de bloque
+## Examen tipo test
 
-- Se publican tras cada bloque.
-- 15 minutos, 10 preguntas.
-- Compatibles con corrección automática.
-- Cada test pesa un 6% de la nota total.
+- 20 preguntas de opción múltiple con cuatro alternativas.
+- Cubre los cinco bloques del curso.
+- Se realiza en el aula virtual, en el horario que indique el departamento académico.
 
-## Proyecto práctico
+## Notebooks de clase
 
 - Repositorio: `gh repo clone franciscosanchezoliveredu/data_processing`
-- Enunciado: `blocks/b05-productivizacion/exercise/README.md`
-- Rúbrica: `evaluacion/rubrica.md`
+- Los 18 notebooks tienen al final un **reto final evaluable**.
 - Entrega: rama `alumno/<tu-nombre>` en el repositorio `data_processing`.
-- **Fecha límite: 31 de diciembre de 2026.**
-
-El proyecto pide un pipeline completo sobre Nexo Commerce:
-
-1. Ingesta y limpieza en Python con validación Pandera.
-2. Proyecto dbt con staging, intermediate y marts.
-3. Al menos un modelo incremental verificado.
-4. Tests de calidad.
-5. Documentación.
-6. README con decisiones.
-7. Instrucciones de reproducción.
+- Trabajas los notebooks en clase, guiados; el reto de cada uno es tu entrega.
+- Sin requisitos ocultos: lo que se evalúa está en el propio notebook.
 
 ## Recursos
 

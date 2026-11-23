@@ -9,8 +9,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     curl \
     && rm -rf /var/lib/apt/lists/*
 
-# dbt-core + postgres adapter + pytest (los tests públicos del proyecto final
-# se ejecutan en este contenedor: ver blocks/b05-productivizacion/exercise/README.md)
+# dbt-core + postgres adapter + pytest (para los tests del ejercicio, si aplica)
 RUN pip install --no-cache-dir \
     dbt-core~=1.8.0 \
     dbt-postgres~=1.8.0 \

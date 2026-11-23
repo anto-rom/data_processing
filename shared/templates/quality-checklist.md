@@ -63,4 +63,4 @@ Relacionado con `shared/templates/data_contract.md` (contrato de datos).
 
 ---
 
-**Cómo usarlo:** hacerlo en la entrega del proyecto y en la revisión de código entre compañeros. Un punto en falso no suspende: lo que se evalúa es que cada punto tenga respuesta.
+**Cómo usarlo:** hacerlo en tus entregas de los notebooks y en la revisión de código entre compañeros. Un punto en falso no suspende: lo que se evalúa es que cada punto tenga respuesta.
