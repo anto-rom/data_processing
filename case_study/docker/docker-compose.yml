@@ -4,7 +4,7 @@ services:
       context: ../..
       dockerfile: case_study/docker/notebook.Dockerfile
     ports:
-      - "8888:8888"
+      - "127.0.0.1:8888:8888"
     volumes:
       - ../..:/home/work
     working_dir: /home/work
@@ -22,7 +22,7 @@ services:
       POSTGRES_PASSWORD: nexo
       POSTGRES_DB: nexo
     ports:
-      - "5432:5432"
+      - "127.0.0.1:15432:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
       - ./init.sql:/docker-entrypoint-initdb.d/init.sql:ro
