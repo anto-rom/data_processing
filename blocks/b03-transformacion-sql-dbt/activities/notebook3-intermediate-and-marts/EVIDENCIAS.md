@@ -120,3 +120,47 @@ mediante dbt y PostgreSQL.
 Los tres modelos se han ejecutado correctamente.
 Se ha validado su granularidad, materialización,
 volumen de registros y principales reglas de calidad.
+
+## Hallazgo DQ-001 — Inconsistencia monetaria
+
+- Severidad propuesta: alta.
+- Capa de origen: intermediate.
+- Modelo: int_orders_enriched.
+- Transacciones afectadas: 2.
+- Pedidos afectados: 2.
+- Clientes afectados: 2.
+- Importe identificado: 599,42 GBP.
+- Estado: identificado y pendiente de remediación.
+
+### Causa raíz
+
+Los pagos se agregan por order_id sin distinguir
+la moneda de la transacción.
+
+### Registros afectados
+
+| txn_id | order_id | customer_id | transaction_amount | transaction_currency | order_currency | txn_type | order_amount | total_paid | payment_status | lifetime_value | avg_order_value | value_tier |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TXN-0081 | ORD-0011 | 63 | 226.22 | GBP | EUR | income | 594.92 | 990.94 | fully_paid | 990.94 | 990.94 | high |
+| TXN-0021 | ORD-0048 | 119 | 373.20 | GBP | EUR | income | 124.96 | 1188.55 | fully_paid | 1188.55 | 1188.55 | high |
+
+### Impacto potencial
+
+La inconsistencia puede propagarse a total_paid,
+payment_status, lifetime_value, avg_order_value
+y value_tier.
+
+### Acción correctiva propuesta
+
+Validar la correspondencia monetaria entre pedidos
+y transacciones antes de realizar las agregaciones.
+
+Cuando se permitan operaciones multidivisa, aplicar
+una conversión FX documentada y conservar los
+importes y monedas originales.
+
+### Decisión
+
+Se mantiene la implementación original del profesor
+para garantizar la compatibilidad con los siguientes
+ejercicios. La incidencia queda documentada.
